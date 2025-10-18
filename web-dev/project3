@@ -1,0 +1,98 @@
+Here's a simple and user-friendly HTML, CSS, and JavaScript code snippet for a basic ticket booking system. It allows users to select the number of tickets and displays the total cost dynamically.
+Html<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ticket Booking System</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      background-color: #f4f4f9;
+    }
+    .booking-container {
+      background: #ffffff;
+      padding: 20px;
+      border-radius: 8px;
+      box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      text-align: center;
+      width: 300px;
+    }
+    .booking-container h2 {
+      margin-bottom: 20px;
+      color: #333;
+    }
+    .form-group {
+      margin-bottom: 15px;
+    }
+    label {
+      display: block;
+      margin-bottom: 5px;
+      font-weight: bold;
+    }
+    input, select, button {
+      width: 100%;
+      padding: 10px;
+      margin: 5px 0;
+      border: 1px solid #ccc;
+      border-radius: 5px;
+    }
+    button {
+      background-color: #007bff;
+      color: white;
+      cursor: pointer;
+      font-weight: bold;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+    .total-cost {
+      margin-top: 20px;
+      font-size: 18px;
+      color: #28a745;
+    }
+  </style>
+</head>
+<body>
+  <div class="booking-container">
+    <h2>Book Your Tickets</h2>
+    <div class="form-group">
+      <label for="ticketType">Ticket Type:</label>
+      <select id="ticketType">
+        <option value="100">Standard - ₹100</option>
+        <option value="200">Premium - ₹200</option>
+        <option value="300">VIP - ₹300</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label for="ticketQuantity">Number of Tickets:</label>
+      <input type="number" id="ticketQuantity" min="1" value="1">
+    </div>
+    <button onclick="calculateTotal()">Calculate Total</button>
+    <div class="total-cost" id="totalCost">Total: ₹0</div>
+  </div>
+
+  <script>
+    function calculateTotal() {
+      const ticketType = document.getElementById('ticketType').value;
+      const ticketQuantity = document.getElementById('ticketQuantity').value;
+      const totalCost = ticketType * ticketQuantity;
+      document.getElementById('totalCost').innerText = `Total: ₹${totalCost}`;
+    }
+  </script>
+</body>
+</html>
+
+How It Works:
+
+Dropdown Menu: Users can select the type of ticket (Standard, Premium, or VIP).
+Input Field: Users can specify the number of tickets they want to book.
+Dynamic Calculation: Clicking the "Calculate Total" button dynamically calculates and displays the total cost.
+
+Feel free to expand this code by adding features like form validation, payment integration, or a backend for storing booking details!

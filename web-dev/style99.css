@@ -1,0 +1,199 @@
+#menu-toggle {
+      display: none;
+    }
+
+    /* Container for icon + menu */
+    .menu-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 200px;
+      z-index: 10;
+    }
+    a{
+        text-decoration: none;
+    }
+
+    /* RHK circular icon */
+    .icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #ff00ff, #00ffff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      animation: rotate 5s linear infinite;
+    }
+
+    /* Menu hidden by default */
+    .menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.5s ease;
+    }
+
+    /* When icon is clicked (checkbox checked) */
+    #menu-toggle:checked ~ .menu {
+      max-height: 500px; /* enough for menu */
+      opacity: 1;
+      animation: slideDown 0.5s ease forwards;
+    }
+
+    /* Menu items */
+    .menu li {
+      padding: 12px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      color:rgb(231, 156, 194);
+      border-bottom: 1px solid #333;
+      cursor: pointer;
+    }
+    .menu:hover{
+      color: antiquewhite;
+      padding: 5px;
+
+    }
+
+    /* Slide down animation */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    
+    .blur-box {
+  width: 100px;
+  padding: 50px;
+  margin: 50px auto;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-align: right;
+  background: linear-gradient(90deg,rgb(245, 245, 245),rgb(240, 84, 84));
+  
+}
+.Firstdiv{
+  background-image: url(image.jpeg);
+  background-repeat: no-repeat;
+  background-size: cover;
+  padding: 300px;
+}
+.Seconddiv{
+  background:rgba(245, 241, 241, 0.3);
+    padding: 30px;
+    border-radius: 10px;
+    backdrop-filter: blur(10px);
+}
+
+.para,.para1,.para2{
+font-size: 20px;
+}
+.Detail{
+  display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(220px,1fr));
+    gap: 20px;
+}
+.Thirddiv{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid cyan;
+    box-shadow: 0px 0px 15px cyan,
+    0px 0px 15px cyan inset;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+.Thirddiv:hover{
+transform: translateY(-5px);
+}
+.Thirddiv img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.fourthdiv{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid  pink ;
+    box-shadow: 0px 0px 15px pink,
+    0px 0px 15px pink inset;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+.fourthdiv:hover{
+transform: translateY(-5px);
+}
+.fourthdiv img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+.fifthdiv{
+    background: #fff;
+    padding: 20px;
+    border-radius: 10px;
+    border: 3px solid lawngreen;
+    box-shadow: 0px 0px 15px lawngreen,
+    0px 0px 15px lawngreen inset;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+
+
+}
+.fifthdiv:hover{
+transform: translateY(-5px);
+}
+.fifthdiv img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 15px;
+}
+h3{
+  font-size: 20px;
+}
+footer{
+    background: #111;
+    color: #fff;
+    margin-top: 2px ;
+    border-radius: 0px 0px 10px 10px ;
+    justify-content: center;
+    text-align: center;
+
+    
+}
+.footer-content{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+}
+.lastpara{
+  font-size: 10px;
+}

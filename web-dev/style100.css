@@ -1,0 +1,171 @@
+#menu-toggle {
+      display: none;
+    }
+   
+
+    /* Container for icon + menu */
+    .menu-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 200px;
+      z-index: 10;
+    }
+    a{
+        text-decoration: none;
+    }
+
+    /* RHK circular icon */
+    .icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #ff00ff, #00ffff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      animation: rotate 5s linear infinite;
+    }
+
+    /* Menu hidden by default */
+    .menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.5s ease;
+    }
+
+    /* When icon is clicked (checkbox checked) */
+    #menu-toggle:checked ~ .menu {
+      max-height: 500px; /* enough for menu */
+      opacity: 1;
+      animation: slideDown 0.5s ease forwards;
+    }
+
+    /* Menu items */
+    .menu li {
+      padding: 12px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      color:rgb(231, 156, 194);
+      border-bottom: 1px solid #333;
+      cursor: pointer;
+    }
+    .menu:hover{
+      color: antiquewhite;
+      padding: 5px;
+
+    }
+
+    /* Slide down animation */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    
+    .blur-box {
+  width: 100px;
+  padding: 50px;
+  margin: 50px auto;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-align: right;
+  background: linear-gradient(90deg,rgb(245, 245, 245),rgb(240, 84, 84));
+  
+}
+body {
+  display: flex;
+  justify-content: center;  /* center horizontally */
+  align-items: center;      /* center vertically */
+  height: 100vh;            /* full viewport height */
+  background: #f1f1f1;
+  perspective: 1500px;
+  background-image: url(book1.jpg);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+ 
+
+    .book {
+      width: 300px;
+      height: 400px;
+      position: relative;
+      transform-style: preserve-3d;
+    }
+
+    input[type=checkbox] {
+      display: none;
+    }
+
+    .page {
+      width: 100%;
+      height: 100%;
+      position: absolute;
+      top: 0;
+      left: 0;
+      background: #fff;
+      border: 2px solid #333;
+      transform-origin: left;
+      transition: transform 1s ease-in-out;
+      backface-visibility: hidden;
+      box-sizing: border-box;
+      padding: 20px;
+      overflow: auto;
+      font-family: serif;
+      line-height: 1.5;
+    }
+
+    .page h1 {
+      margin-top: 0;
+      text-align: center;
+    }
+
+    /* Cover + z-index stacking */
+    .cover { background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover;
+       color: #fff;
+        font-weight: bold;
+         z-index: 5;
+         
+         }
+    .p1 { z-index: 4;
+    background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover; }
+    .p2 { z-index: 3;background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover; }
+    .p3 { z-index: 2;background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover; }
+    .p4 { z-index: 1;background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover; }
+    .back { background: #3c1053; color: #fff; font-weight: bold;background-image: url(bookpage.jpg);background-repeat:no-repeat ; background-size: cover; }
+
+    /* Flip effect */
+    #c1:checked ~ .book .cover { transform: rotateY(-180deg); }
+    #c2:checked ~ .book .p1   { transform: rotateY(-180deg); }
+    #c3:checked ~ .book .p2   { transform: rotateY(-180deg); }
+    #c4:checked ~ .book .p3   { transform: rotateY(-180deg); }
+    #c5:checked ~ .book .p4   { transform: rotateY(-180deg); }
+
+    label {
+      cursor: pointer;
+    }
+  .heading{
+    text-align: center;
+    align-items: centers;
+  }
+  
+
+
+    

@@ -1,0 +1,78 @@
+ <!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book a Concert Ticket</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="menu-container">
+    <!-- Hidden checkbox controls toggle -->
+    <input type="checkbox" id="menu-toggle">
+    <!-- Label acts as clickable icon -->
+    <label for="menu-toggle" class="icon">RHK</label>
+
+    <!-- Menu items -->
+    <ul class="menu">
+      <h1 class="blur-box">RHK Vibes </h1>
+       <a href="Home.html">
+        <li>Home</li>
+       </a>
+      <a href="Origins of Music.html">
+        <li>Origins of music</li>
+      </a>
+      <a href="benefit.html">
+        <li>Benefits of Music</li>
+      </a>
+      <a href="index1.html">
+
+      <li>Book Tickets</li>
+      </a>
+    </ul>
+  </div>
+
+  <!-- The animated background -->
+  <div class="background-animated">
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+    <div class="shape"></div>
+  </div>
+  <i>
+<h1 class="top">
+            Book a <br> Concert  Ticket</h1></i>
+            </div>
+  <!-- Booking Form Card -->
+  <div class="booking-card">
+   
+    <h2>Book Your Tickets</h2>
+
+    <div class="form-group">
+      <label for="ticketType">Ticket Type:</label>
+      <select id="ticketType">
+        <option value="100">Standard - ₹100</option>
+        <option value="200">Premium - ₹200</option>
+        <option value="300">VIP - ₹300</option>
+      </select>
+    </div>
+
+    <div class="form-group">
+      <label for="ticketQuantity">Number of Tickets:</label>
+      <input type="number" id="ticketQuantity" min="1" value="1">
+    </div>
+
+    <button>Calculate Total</button>
+    <div class="total-cost">Total: ₹0</div>
+  </div>
+</body>
+
+</html>

@@ -1,0 +1,321 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  /* Local system font */
+  background-color:rgba(207, 209, 219, 0.849);
+  overflow: hidden;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #f5f8ff;
+}
+.top{
+    
+    color: rgba(11, 10, 10, 0.749);
+    text-align: left;
+    justify-items: left;
+    font-size: 80px;
+    
+  text-shadow: 2px 2px 5px rgb(177, 31, 177);
+
+     white-space: nowrap;
+     overflow: hidden;
+     border-right: 5px solid black;
+     animation: typewriter 3s steps(30 , end) forwards,blink 1s steps(40, end) infinite;
+
+} 
+@keyframes typewriter{
+    from{width: 0%;}
+    to {width: 100%;}
+
+}
+@keyframes blink {
+    from {border-color: black;}
+    to {border-color: transparent;}
+}
+
+/* Booking Card */
+.booking-card {
+  position: relative;
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+  border-radius: 20px;
+  background: linear-gradient(135deg, #1f2937, #111827);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+  z-index: 1;
+  text-align: center;
+}
+booking-card h1 {
+  font-size: 2rem;
+  font-weight: 800;
+  background: linear-gradient(to right, #14b8a6, #06b6d4);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  margin-bottom: 10px;
+}
+
+.booking-card h2 {
+  font-size: 1.2rem;
+  font-weight: 600;
+  color: #d1d5db;
+  margin-bottom: 20px;
+}
+
+.form-group {
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  color: #9ca3af;
+  display: block;
+  margin-bottom: 5px;
+}
+
+.form-group select,
+.form-group input {
+  width: 100%;
+  padding: 10px;
+  border-radius: 10px;
+  background: rgba(55, 65, 81, 0.6);
+  border: 1px solid #4b5563;
+  color: #e5e7eb;
+  font-size: 1rem;
+}
+
+button {
+  width: 100%;
+  padding: 12px;
+  font-size: 1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(to right, #9333ea, #ec4899);
+  transition: transform 0.2s ease, background 0.3s ease;
+}
+
+button:hover {
+  transform: scale(1.05);
+  background: linear-gradient(to right, #7e22ce, #db2777);
+}
+
+.total-cost {
+  margin-top: 15px;
+  font-size: 1.2rem;
+  font-weight: bold;
+}
+
+/* Background Animation */
+.background-animated {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  overflow: hidden;
+}
+
+.shape {
+  position: absolute;
+  bottom: -100px;
+  border-radius: 50%;
+  opacity: 0.5;
+  animation: floatUp 20s linear infinite;
+}
+
+.shape:nth-child(1) {
+  width: 40px;
+  height: 40px;
+  left: 10%;
+  background: rgba(17, 78, 184, 0.808);
+  animation-duration: 12s;
+}
+
+.shape:nth-child(2) {
+  width: 20px;
+  height: 20px;
+  left: 20%;
+  background: rgba(132, 206, 12, 0.804);
+  animation-duration: 15s;
+}
+
+.shape:nth-child(3) {
+  width: 50px;
+  height: 50px;
+  left: 35%;
+  background: rgba(174, 202, 16, 0.785);
+  animation-duration: 18s;
+}
+
+.shape:nth-child(4) {
+  width: 80px;
+  height: 80px;
+  left: 50%;
+  background: rgba(201, 12, 116, 0.781);
+  animation-duration: 10s;
+}
+
+.shape:nth-child(5) {
+  width: 35px;
+  height: 35px;
+  left: 65%;
+  background: rgba(215, 157, 11, 0.824);
+  animation-duration: 16s;
+}
+
+.shape:nth-child(6) {
+  width: 60px;
+  height: 60px;
+  left: 75%;
+  background: rgba(126, 21, 223, 0.872);
+  animation-duration: 14s;
+}
+
+.shape:nth-child(7) {
+  width: 90px;
+  height: 90px;
+  left: 85%;
+  background: rgba(180, 8, 8, 0.683);
+  animation-duration: 20s;
+}
+
+.shape:nth-child(8) {
+  width: 25px;
+  height: 25px;
+  left: 95%;
+  background: rgba(222, 62, 8, 0.854);
+  animation-duration: 13s;
+}
+
+.shape:nth-child(9) {
+  width: 30px;
+  height: 30px;
+  left: 5%;
+  background: rgba(240, 241, 240, 0.826);
+  animation-duration: 22s;
+}
+
+.shape:nth-child(10) {
+  width: 70px;
+  height: 70px;
+  left: 40%;
+  background: rgba(77, 3, 7, 0.856);
+  animation-duration: 17s;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) rotate(0deg);
+    opacity: 0.3;
+  }
+
+  100% {
+    transform: translateY(-110vh) rotate(360deg);
+    opacity: 0;
+  }
+}
+#menu-toggle {
+  
+      display: none;
+    }
+   
+
+    /* Container for icon + menu */
+    .menu-container {
+      position: absolute;
+      top: 20px;
+      left: 20px;
+      width: 200px;
+      z-index: 10;
+    }
+    a{
+        text-decoration: none;
+    }
+
+    /* RHK circular icon */
+    .icon {
+      width: 70px;
+      height: 70px;
+      border-radius: 50%;
+      background: linear-gradient(45deg, #ff00ff, #00ffff);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-weight: bold;
+      color: white;
+      font-size: 20px;
+      cursor: pointer;
+      animation: rotate 5s linear infinite;
+    }
+
+    /* Menu hidden by default */
+    .menu {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+      max-height: 0;
+      overflow: hidden;
+      opacity: 0;
+      transition: max-height 0.5s ease, opacity 0.5s ease;
+    }
+
+    /* When icon is clicked (checkbox checked) */
+    #menu-toggle:checked ~ .menu {
+      max-height: 500px; /* enough for menu */
+      opacity: 1;
+      animation: slideDown 0.5s ease forwards;
+    }
+
+    /* Menu items */
+    .menu li {
+      padding: 12px;
+      text-align: center;
+      background: rgba(0, 0, 0, 0.6);
+      color:rgb(231, 156, 194);
+      border-bottom: 1px solid #333;
+      cursor: pointer;
+    }
+    .menu:hover{
+      color: antiquewhite;
+      padding: 5px;
+
+    }
+
+    /* Slide down animation */
+    @keyframes slideDown {
+      from {
+        transform: translateY(-20px);
+        opacity: 0;
+      }
+      to {
+        transform: translateY(0);
+        opacity: 1;
+      }
+    }
+    
+    .blur-box {
+  width: 100px;
+  padding: 50px;
+  margin: 50px auto;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1); /* transparent white */
+  backdrop-filter: blur(10px); /* blur effect */
+  -webkit-backdrop-filter: blur(10px); /* Safari support */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  color: white;
+  text-align: right;
+  background: linear-gradient(90deg,rgb(245, 245, 245),rgb(240, 84, 84));
+  
+}
